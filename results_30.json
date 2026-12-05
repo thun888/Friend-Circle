@@ -1,0 +1,340 @@
+{
+  "statistical_data": {
+    "friends_num": 25,
+    "active_num": 24,
+    "error_num": 1,
+    "article_num": 47,
+    "last_updated_time": "2026-12-05 14:47:30"
+  },
+  "article_data": [
+    {
+      "title": "C语言学习笔记之(用户自定义数据类型)",
+      "created": "2026-12-04 17:21",
+      "link": "https://www.wsjj.top/archives/c19/",
+      "author": "网笙久久",
+      "avatar": "/img/friends/friends-avatar_wsjj-top.webp"
+    },
+    {
+      "title": "C语言学习笔记之(文件包含命令)",
+      "created": "2026-12-04 17:07",
+      "link": "https://www.wsjj.top/archives/c18/",
+      "author": "网笙久久",
+      "avatar": "/img/friends/friends-avatar_wsjj-top.webp"
+    },
+    {
+      "title": "Memos 升级把 API v1 砍了，说说广场这样迁过来",
+      "created": "2026-12-04 00:00",
+      "link": "https://dusays.com/posts/901/",
+      "author": "杜老师说",
+      "avatar": "https://cdn.dusays.com/avatar.png"
+    },
+    {
+      "title": "Windows11恢复旧版右键菜单",
+      "created": "2026-12-01 18:23",
+      "link": "https://blog.wyj5211.top/archives/win11-context-menu.html",
+      "author": "wyj5211的小站",
+      "avatar": "/img/friends/friends-avatar_5802ef407e84292358999b15c6cd39de.webp"
+    },
+    {
+      "title": "站点迁移至 Hugo",
+      "created": "2026-11-30 22:55",
+      "link": "https://www.wsjj.top/archives/177/",
+      "author": "网笙久久",
+      "avatar": "/img/friends/friends-avatar_wsjj-top.webp"
+    },
+    {
+      "title": "【深渊】已上线",
+      "created": "2026-11-30 13:30",
+      "link": "https://blog.661212.xyz/articles/%E3%80%90%E6%B7%B1%E6%B8%8A%E3%80%91%E5%B7%B2%E4%B8%8A%E7%BA%BF",
+      "author": "Wang's blog",
+      "avatar": "/img/friends/friends-avatar_wang-blog.webp"
+    },
+    {
+      "title": "月记 19：2026 年 11 月小结",
+      "created": "2026-11-30 08:00",
+      "link": "https://www.linexic.top/post/monthly-19-2026-nov/",
+      "author": "LineXic's website",
+      "avatar": "/img/friends/friends-avatar_linexic-top.webp"
+    },
+    {
+      "title": "C语言学习笔记之(预处理命令)",
+      "created": "2026-11-28 16:58",
+      "link": "https://www.wsjj.top/archives/c17/",
+      "author": "网笙久久",
+      "avatar": "/img/friends/friends-avatar_wsjj-top.webp"
+    },
+    {
+      "title": "C语言学习笔记之(指针)续",
+      "created": "2026-11-28 16:57",
+      "link": "https://www.wsjj.top/archives/c16/",
+      "author": "网笙久久",
+      "avatar": "/img/friends/friends-avatar_wsjj-top.webp"
+    },
+    {
+      "title": "我把日程、订位和降价提醒，都交给了一颗豆子",
+      "created": "2026-11-28 00:00",
+      "link": "https://dusays.com/posts/900/",
+      "author": "杜老师说",
+      "avatar": "https://cdn.dusays.com/avatar.png"
+    },
+    {
+      "title": "解决将Qwen接入DeepSeek Harness后出现的视觉输入错误",
+      "created": "2026-11-24 11:56",
+      "link": "https://blog.wyj5211.top/archives/dsh-qwen-visual-error.html",
+      "author": "wyj5211的小站",
+      "avatar": "/img/friends/friends-avatar_5802ef407e84292358999b15c6cd39de.webp"
+    },
+    {
+      "title": "凌晨一点，我在厨房开椰子",
+      "created": "2026-11-22 00:00",
+      "link": "https://dusays.com/posts/899/",
+      "author": "杜老师说",
+      "avatar": "https://cdn.dusays.com/avatar.png"
+    },
+    {
+      "title": "Hello World",
+      "created": "2026-11-21 10:49",
+      "link": "https://blog.mc-sep.top/2026/11/21/hello-world/",
+      "author": "MC-Sep",
+      "avatar": "/img/friends/friends-avatar_mc-sep.webp"
+    },
+    {
+      "title": "爬坑笔记，I219-LM在PVE上间歇性失联问题修复",
+      "created": "2026-11-17 19:28",
+      "link": "https://poise.ink/archives/688546.html",
+      "author": "谨言慎行",
+      "avatar": "/img/friends/friends-avatar_poise-ink.png"
+    },
+    {
+      "title": "免费服务友链朋友圈上线了",
+      "created": "2026-11-16 00:00",
+      "link": "https://dusays.com/posts/898/",
+      "author": "杜老师说",
+      "avatar": "https://cdn.dusays.com/avatar.png"
+    },
+    {
+      "title": "失业记录日记",
+      "created": "2026-11-12 06:09",
+      "link": "https://flyalready.com/2026-11-11-unemployment-pending/",
+      "author": "宇宙尽头的餐馆",
+      "avatar": "/img/friends/friends-avatar_infinitesum-avatar.webp"
+    },
+    {
+      "title": "健身是最被低估的省钱方式",
+      "created": "2026-11-10 00:00",
+      "link": "https://dusays.com/posts/897/",
+      "author": "杜老师说",
+      "avatar": "https://cdn.dusays.com/avatar.png"
+    },
+    {
+      "title": "世界之外的往事",
+      "created": "2026-11-09 18:47",
+      "link": "https://www.yt-blog.top/21357/",
+      "author": "Fgaoxing",
+      "avatar": "https://npm.elemecdn.com/ytblogimg/webp/logo.webp"
+    },
+    {
+      "title": "如何通过 NodeWarden 来搭建自己的密码部署服务的",
+      "created": "2026-11-08 08:00",
+      "link": "https://www.linexic.top/post/build-nodewarden/",
+      "author": "LineXic's website",
+      "avatar": "/img/friends/friends-avatar_linexic-top.webp"
+    },
+    {
+      "title": "使用NAT66配置校园网IPv6访问",
+      "created": "2026-11-01 14:33",
+      "link": "https://blog.wyj5211.top/archives/ipv6-nat66.html",
+      "author": "wyj5211的小站",
+      "avatar": "/img/friends/friends-avatar_5802ef407e84292358999b15c6cd39de.webp"
+    },
+    {
+      "title": "HexStudio：把 Hexo 博客管理搬进 Android 和 Cloudflare",
+      "created": "2026-10-31 22:24",
+      "link": "https://blog.lvbyte.top/posts/hexstudio-android-cloudflare/",
+      "author": "字节君",
+      "avatar": "https://npm.elemecdn.com/lvbyte-cdn/20230104/%E8%8B%B9%E6%9E%9C.156l7bksen40.jpg"
+    },
+    {
+      "title": "月记 18：2026 年 10 月小结",
+      "created": "2026-10-30 08:00",
+      "link": "https://www.linexic.top/post/monthly-18-2026-oct/",
+      "author": "LineXic's website",
+      "avatar": "/img/friends/friends-avatar_linexic-top.webp"
+    },
+    {
+      "title": "亮相",
+      "created": "2026-10-24 20:22",
+      "link": "https://blog.kfdzcoffee.cn/archives/composition-4",
+      "author": "咖啡豆子coffee的小站",
+      "avatar": "https://gate.assets.hzchu.top/fs/old/files/mount/pic/myself/2024/11/1730466514449.png@!avatar"
+    },
+    {
+      "title": "给博客接上 Steam：一个实时同步的游戏库页面",
+      "created": "2026-10-16 23:50",
+      "link": "https://blog.lvbyte.top/posts/steam-library-live/",
+      "author": "字节君",
+      "avatar": "https://npm.elemecdn.com/lvbyte-cdn/20230104/%E8%8B%B9%E6%9E%9C.156l7bksen40.jpg"
+    },
+    {
+      "title": "Steam Deck 初体验与折腾指南",
+      "created": "2026-10-16 17:46",
+      "link": "https://blog.lvbyte.top/posts/steam-deck-guide/",
+      "author": "字节君",
+      "avatar": "https://npm.elemecdn.com/lvbyte-cdn/20230104/%E8%8B%B9%E6%9E%9C.156l7bksen40.jpg"
+    },
+    {
+      "title": "修改Nginx配置文件，禁止直接IP访问",
+      "created": "2026-10-12 22:42",
+      "link": "https://blog.wyj5211.top/archives/nginx-noip.html",
+      "author": "wyj5211的小站",
+      "avatar": "/img/friends/friends-avatar_5802ef407e84292358999b15c6cd39de.webp"
+    },
+    {
+      "title": "软件分享 - Windows副屏信息展示软件",
+      "created": "2026-10-08 19:06",
+      "link": "https://blog.wyj5211.top/archives/SubScreen.html",
+      "author": "wyj5211的小站",
+      "avatar": "/img/friends/friends-avatar_5802ef407e84292358999b15c6cd39de.webp"
+    },
+    {
+      "title": "GDPC宿舍电费查询：从 Windows 托盘到 Android 应用",
+      "created": "2026-10-04 07:47",
+      "link": "https://blog.lvbyte.top/posts/dorm-power-two-clients/",
+      "author": "字节君",
+      "avatar": "https://npm.elemecdn.com/lvbyte-cdn/20230104/%E8%8B%B9%E6%9E%9C.156l7bksen40.jpg"
+    },
+    {
+      "title": "勇闯“无人区”",
+      "created": "2026-10-03 23:23",
+      "link": "https://blog.kfdzcoffee.cn/archives/composition-3",
+      "author": "咖啡豆子coffee的小站",
+      "avatar": "https://gate.assets.hzchu.top/fs/old/files/mount/pic/myself/2024/11/1730466514449.png@!avatar"
+    },
+    {
+      "title": "月记 17：2026 年 9 月小结",
+      "created": "2026-09-30 08:00",
+      "link": "https://www.linexic.top/post/monthly-17-2026-sept/",
+      "author": "LineXic's website",
+      "avatar": "/img/friends/friends-avatar_linexic-top.webp"
+    },
+    {
+      "title": "关于AIGC，本站，或者说，我，会有什么态度",
+      "created": "2026-09-20 22:52",
+      "link": "https://blog.kfdzcoffee.cn/archives/viewsaboutAIGC",
+      "author": "咖啡豆子coffee的小站",
+      "avatar": "https://gate.assets.hzchu.top/fs/old/files/mount/pic/myself/2024/11/1730466514449.png@!avatar"
+    },
+    {
+      "title": "关于河北“一市一校服”政策的自我解读",
+      "created": "2026-09-19 08:00",
+      "link": "https://www.linexic.top/post/he-bei-yi-shi-yi-xiao-fu/",
+      "author": "LineXic's website",
+      "avatar": "/img/friends/friends-avatar_linexic-top.webp"
+    },
+    {
+      "title": "醇香小记·第二十二期",
+      "created": "2026-08-29 00:32",
+      "link": "https://blog.kfdzcoffee.cn/archives/mellownote22",
+      "author": "咖啡豆子coffee的小站",
+      "avatar": "https://gate.assets.hzchu.top/fs/old/files/mount/pic/myself/2024/11/1730466514449.png@!avatar"
+    },
+    {
+      "title": "小说·序章+第一章",
+      "created": "2026-08-11 22:42",
+      "link": "https://blog.kfdzcoffee.cn/archives/novel-x-1",
+      "author": "咖啡豆子coffee的小站",
+      "avatar": "https://gate.assets.hzchu.top/fs/old/files/mount/pic/myself/2024/11/1730466514449.png@!avatar"
+    },
+    {
+      "title": "趁着端午假期，把博客从Hexo迁移回了Typecho",
+      "created": "2026-06-21 08:26",
+      "link": "https://poise.ink/archives/954460.html",
+      "author": "谨言慎行",
+      "avatar": "/img/friends/friends-avatar_poise-ink.png"
+    },
+    {
+      "title": "使用CloudFlare Workers搭建网页截图API",
+      "created": "2026-03-02 14:15",
+      "link": "https://poise.ink/archives/187982.html",
+      "author": "谨言慎行",
+      "avatar": "/img/friends/friends-avatar_poise-ink.png"
+    },
+    {
+      "title": "MiniGFM：3KB的轻量Markdown渲染库",
+      "created": "2026-01-30 16:46",
+      "link": "https://www.yt-blog.top/31114/",
+      "author": "Fgaoxing",
+      "avatar": "https://npm.elemecdn.com/ytblogimg/webp/logo.webp"
+    },
+    {
+      "title": "Go反射：性能瓶颈与零拷贝优化",
+      "created": "2026-01-30 13:54",
+      "link": "https://www.yt-blog.top/38912/",
+      "author": "Fgaoxing",
+      "avatar": "https://npm.elemecdn.com/ytblogimg/webp/logo.webp"
+    },
+    {
+      "title": "至全体朋友",
+      "created": "2025-09-29 17:21",
+      "link": "https://www.yt-blog.top/23534/",
+      "author": "Fgaoxing",
+      "avatar": "https://npm.elemecdn.com/ytblogimg/webp/logo.webp"
+    },
+    {
+      "title": "给博客添加一个自动更新基金持仓盈亏的页面",
+      "created": "2025-07-15 15:06",
+      "link": "https://poise.ink/archives/549988.html",
+      "author": "谨言慎行",
+      "avatar": "/img/friends/friends-avatar_poise-ink.png"
+    },
+    {
+      "title": "2faWeb：无服务部署的在线二步验证器",
+      "created": "2025-05-24 23:34",
+      "link": "https://blog.lvbyte.top/posts/3b7df8e9/",
+      "author": "字节君",
+      "avatar": "https://npm.elemecdn.com/lvbyte-cdn/20230104/%E8%8B%B9%E6%9E%9C.156l7bksen40.jpg"
+    },
+    {
+      "title": "绿联云Docker默认的Bridge网络开启IPv6",
+      "created": "2025-04-04 17:30",
+      "link": "https://poise.ink/archives/987981.html",
+      "author": "谨言慎行",
+      "avatar": "/img/friends/friends-avatar_poise-ink.png"
+    },
+    {
+      "title": "[GitHub项目推荐]CloudPaste：基于 Cloudflare 的在线剪贴板与文件分享服务",
+      "created": "2025-04-02 04:12",
+      "link": "https://blog.661212.xyz/articles/%5BGitHub%E9%A1%B9%E7%9B%AE%E6%8E%A8%E8%8D%90%5DCloudPaste%EF%BC%9A%E5%9F%BA%E4%BA%8E%20Cloudflare%20%E7%9A%84%E5%9C%A8%E7%BA%BF%E5%89%AA%E8%B4%B4%E6%9D%BF%E4%B8%8E%E6%96%87%E4%BB%B6%E5%88%86%E4%BA%AB%E6%9C%8D%E5%8A%A1",
+      "author": "Wang's blog",
+      "avatar": "/img/friends/friends-avatar_wang-blog.webp"
+    },
+    {
+      "title": "Goh：一款Go语言的预编译快速模板引擎。（Benchmark排名第一）",
+      "created": "2025-02-03 02:01",
+      "link": "https://www.yt-blog.top/32971/",
+      "author": "Fgaoxing",
+      "avatar": "https://npm.elemecdn.com/ytblogimg/webp/logo.webp"
+    },
+    {
+      "title": "[续]为高通410随身WiFi扩展接口",
+      "created": "2025-01-25 12:40",
+      "link": "https://blog.661212.xyz/articles/%5B%E7%BB%AD%5D%E4%B8%BA%E9%AB%98%E9%80%9A410%E9%9A%8F%E8%BA%ABWiFi%E6%89%A9%E5%B1%95%E6%9B%B4%E5%A4%9A%E6%8E%A5%E5%8F%A3",
+      "author": "Wang's blog",
+      "avatar": "/img/friends/friends-avatar_wang-blog.webp"
+    },
+    {
+      "title": "高通410随身WiFi刷入Debian简记",
+      "created": "2024-08-25 12:40",
+      "link": "https://blog.661212.xyz/articles/%E9%AB%98%E9%80%9A410%E9%9A%8F%E8%BA%ABWiFi%E8%BE%93%E5%85%A5debian%E7%AE%80%E8%AE%B0",
+      "author": "Wang's blog",
+      "avatar": "/img/friends/friends-avatar_wang-blog.webp"
+    },
+    {
+      "title": "Cloudflare pages 简单搭建有统计功能的漂亮的短链接服务",
+      "created": "2024-07-18 13:48",
+      "link": "https://blog.661212.xyz/articles/Cloudflare%20pages%20%E7%AE%80%E5%8D%95%E6%90%AD%E5%BB%BA%E6%9C%89%E7%BB%9F%E8%AE%A1%E5%8A%9F%E8%83%BD%E7%9A%84%E6%BC%82%E4%BA%AE%E7%9A%84%E7%9F%AD%E9%93%BE%E6%8E%A5%E6%9C%8D%E5%8A%A1",
+      "author": "Wang's blog",
+      "avatar": "/img/friends/friends-avatar_wang-blog.webp"
+    }
+  ]
+}
